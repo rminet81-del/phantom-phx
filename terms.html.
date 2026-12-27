@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conditions d'utilisation - PHANTOM</title>
+<style>
+body{background:#101018;color:white;font-family:Arial;padding:30px;line-height:1.6}
+h1,h2{color:#a855f7}
+main{max-width:800px;margin:auto}
+</style>
+</head>
+<body>
+<main>
+<h1>PHANTOM [PHX]</h1>
+<h2>Conditions d'utilisation</h2>
+<p>Dernière mise à jour : 28 décembre 2026</p>
+
+<h2>1. Utilisation</h2>
+<p>En utilisant le bot PHANTOM, tu acceptes ces conditions.</p>
+
+<h2>2. Comportement</h2>
+<p>Les utilisateurs doivent respecter les règles du serveur et ne pas utiliser le bot pour harceler ou perturber les autres membres.</p>
+
+<h2>3. Sanctions</h2>
+<p>Le staff peut limiter l'accès au bot en cas d'abus ou de non-respect des règles.</p>
+
+<h2>4. Disponibilité</h2>
+<p>Le bot peut être temporairement indisponible pour maintenance ou mise à jour.</p>
+
+<h2>5. Contact</h2>
+<p>Pour toute question, contacte l'équipe PHANTOM sur notre serveur Discord.</p>
+</main>
+</body>
+</html>
