@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Confidentialité - PHANTOM</title>
+<style>
+body{background:#101018;color:white;font-family:Arial;padding:30px;line-height:1.6}
+h1,h2{color:#a855f7}
+main{max-width:800px;margin:auto}
+</style>
+</head>
+<body>
+<main>
+<h1>PHANTOM [PHX]</h1>
+<h2>Politique de confidentialité</h2>
+<p>Dernière mise à jour : 28 décembre 2026</p>
+
+<h2>1. Données collectées</h2>
+<p>Les données éventuellement traitées dépendent des fonctionnalités du bot. Les informations réellement collectées doivent être précisées ici.</p>
+
+<h2>2. Utilisation des données</h2>
+<p>Les données sont utilisées uniquement pour faire fonctionner les fonctionnalités du bot et assurer sa gestion.</p>
+
+<h2>3. Partage des données</h2>
+<p>Les données ne doivent pas être partagées sans raison légitime. Les éventuels services tiers doivent être indiqués ici.</p>
+
+<h2>4. Conservation et suppression</h2>
+<p>Précise ici combien de temps les données sont conservées et comment demander leur suppression.</p>
+
+<h2>5. Contact</h2>
+<p>Pour toute question concernant la confidentialité, contacte l'équipe PHANTOM sur notre serveur Discord.</p>
+</main>
+</body>
+</html>
